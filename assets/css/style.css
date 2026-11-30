@@ -1,0 +1,46 @@
+/* Custom Styles for Car Rental System */
+
+:root {
+    --primary-dark: #212529;
+    --accent-blue: #007bff;
+}
+
+body {
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Ensure footer stays at the bottom */
+main {
+    flex: 1;
+}
+
+/* Card Styling for 'Available Cars' page */
+.card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Form Styling */
+.form-control:focus, .form-select:focus {
+    border-color: var(--accent-blue);
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Navigation tweaks */
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+/* Alerts and Messages */
+.alert {
+    border-radius: 8px;
+    border: none;
+}
